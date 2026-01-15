@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css" />
+    <link rel="stylesheet" href="fontawesome-free-6.7.2-web/css/all.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    <div id="pre-loader">
+      <div class="pre-loader-box">
+        <div class="outer-circle"></div>
+        <div class="inner-circle"></div>
+      </div>
+    </div>
+    <div class="error-message" id="error-message">
+      <button type="button" class="close-btn" id="close">&times;</button>
+      <span id="error-text">oops the teacher already exist</span>
+    </div>
+    <div class="success-message">
+      <div class="box">
+        <i class="fa fa-check"></i>
+        <h3>teacher details added succefully</h3>
+      </div>
+    </div>
+    <main>
+      <div class="logo">
+        <img id="badge" src="/images/images/images (4).png" />
+      </div>
+
+      <div class="login-box-container">
+        <form class="box active" id="student">
+          <h1>Student's login</h1>
+          <span>
+            <input
+              type="text"
+              placeholder="enter your username"
+              id="s-username"
+            />
+            <i class="fa fa-user"></i>
+          </span>
+          <span>
+            <input type="input" placeholder="enter your middlename" id="s-password" />
+            <i class="fa fa-lock"></i>
+          </span>
+          <span>
+            <input type="input" placeholder="enter your email" id="s-password" />
+            <i class="fa fa-lock"></i>
+          </span>
+          <span>
+            <input type="password" placeholder="enter password" id="s-password" />
+            <i class="fa fa-lock"></i>
+          </span>
+          <span>
+            <input type="password" placeholder="retype your password" id="s-password" />
+            <i class="fa fa-lock"></i>
+          </span>
+          <div class="redirections">
+            <button type="button" class="student">student login</button>
+            <button type="button" class="teacher">teacher login</button>
+          </div>
+          <div class="login-btn">
+            <button type="button" class="login">login</button>
+            <a href="#">forgot password</a>
+          </div>
+        </form>
+        <form class="box" id="teacher">
+          <h1>Teacher's login</h1>
+          <span>
+            <input
+              type="text"
+              placeholder="enter your username"
+              id="t-username"
+            />
+            <i class="fa fa-envelope"></i>
+          </span>
+          <span>
+            <input type="input" placeholder="enter field?" id="t-password" />
+            <i class="fa fa-key"></i>
+          </span>
+          <div class="redirections">
+            <button type="button" class="student">student login</button>
+            <button type="button" class="teacher">teacher login</button>
+          </div>
+          <div class="login-btn">
+            <button type="button" class="login">login</button>
+            <a href="#">forgot password</a>
+          </div>
+        </form>
+      </div>
+
+      <div class="bubbles">
+        <img src="/images/images/party.png" />
+        <img src="/images/images/bubble.png" />
+        <img src="/images/images/party.png" />
+        <img src="/images/images/party.png" />
+        <img src="/images/images/bubble.png" />
+        <img src="/images/images/party.png" />
+        <img src="/images/images/bubble.png" />
+      </div>
+    </main>
+  </body>
+</html>
